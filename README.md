@@ -158,3 +158,12 @@ O `Dockerfile` compila o site, treina o modelo e sobe a API, que também entrega
 - `DATABASE_URL`: um PostgreSQL (o plano gratuito do [Neon](https://neon.tech) atende), para as contas não sumirem a cada nova versão.
 
 No painel do Spotify, adicione o endereço do site seguido de `/callback` nos *Redirect URIs*. No plano gratuito o serviço "dorme" depois de 15 minutos sem acesso, e o primeiro acesso seguinte leva cerca de um minuto.
+
+---
+
+## 📚 Materiais do projeto
+
+- [Documento final](docs/EchoTrack-Documento-Final.pdf): visão geral, requisitos, dados, modelo, avaliação, limitações e trabalhos futuros.
+- [Apresentação do PI VI](docs/EchoTrack-Apresentacao-PI-VI.pptx): 12 slides usados na apresentação final.
+
+**Equipe:** Eduardo Bonassi Borsatto, Enrico Gazal Regazzini, Flávio Silva Teles Júnior, Gabriel Jesus Vilares e Lucas Ferro do Prado.
